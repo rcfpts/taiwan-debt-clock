@@ -1,10 +1,10 @@
 {
   "success": true,
-  "date": "115年12月11日",
+  "date": "115年12月18日",
   "long_term": 58319,
-  "short_term": 350,
-  "total": 58669,
+  "short_term": 300,
+  "total": 58619,
   "per_capita": 25.3,
   "source": "https://www.nta.gov.tw/singlehtml/17?cntId=nta_7906_17",
-  "checked_at": "2026-12-24T00:30:57.362161+08:00"
+  "checked_at": "2026-12-24T15:21:13.223520+08:00"
 }
